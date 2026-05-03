@@ -1,0 +1,70 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 5px;
+    padding: 02px;
+    
+}
+
+header {
+    background: #249;
+    color: rgb(12, 12, 12);
+    padding: 20px;
+    text-align: center;
+
+}
+ nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-align:left;
+}
+div a{
+    text-align: left;
+}
+
+        
+section {
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+    background: rgb(50, 146, 141);
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.project {
+    background: #5c3434;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #333;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #868484;
+    color: rgb(0, 0, 0);
+    margin-top: 20px;
+}
+.my-button {
+  /* Basic styling for visibility */
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: 5px;
+  border-radius: 5px;
+  /* Default cursor might be auto or default, but the hover will change it */
+}
+
+.my-button:hover {
+  /* This is the crucial line */
+  cursor: pointer; /* Changes the cursor to a hand icon on hover */
+}
+
+my-btn{
+    width:100%; 
+    padding:10px;
+    margin:10px 0;
+}
